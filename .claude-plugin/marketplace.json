@@ -1,0 +1,14 @@
+{
+  "name": "anime-characters",
+  "owner": {
+    "name": "aimrdy"
+  },
+  "description": "The Anime Characters skill by aimrdy",
+  "plugins": [
+    {
+      "name": "anime-characters",
+      "source": "./",
+      "description": "Build cel-shaded 3D anime characters in code for the browser with Claude: three finished ones with a selector to change between them, or your own. Made with WebGPU and Three.js."
+    }
+  ]
+}

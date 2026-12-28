@@ -1,0 +1,13 @@
+{
+  "name": "anime-characters",
+  "description": "Build cel-shaded 3D anime characters in code for the browser with Claude: three finished ones with a selector to change between them, or your own. Made with WebGPU and Three.js.",
+  "version": "1.0.0",
+  "author": {
+    "name": "aimrdy",
+    "url": "https://github.com/aimrdy"
+  },
+  "homepage": "https://github.com/aimrdy/anime-characters",
+  "repository": "https://github.com/aimrdy/anime-characters",
+  "license": "MIT",
+  "keywords": ["threejs", "webgpu", "tsl", "anime", "cel-shading", "toon-shader", "character", "3d"]
+}
